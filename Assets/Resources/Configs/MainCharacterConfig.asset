@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4b16f62732bf2c4db40a2733634f540, type: 3}
+  m_Name: MainCharacterConfig
+  m_EditorClassIdentifier: 
+  <Prefab>k__BackingField: {fileID: 1689343494709591887, guid: 9988164ef9d0bc746acdd24df104eb79,
+    type: 3}
